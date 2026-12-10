@@ -64,10 +64,10 @@ With `k = 0`, this is the original problem, so the results should match the othe
 
 ```
 .
-├── brute_force.cpp      # Baseline solution
-├── stack_solution.cpp   # Improved stack solution
-├── twist.cpp            # Twist with up to k removals
-└── README.md
+├── README.md
+├── brute-force-solution.cpp   # Baseline solution
+├── improved-solution.cpp      # Improved stack solution
+└── twist-solution.cpp         # Twist with up to k removals
 ```
 
 ## How to Run
@@ -75,33 +75,8 @@ With `k = 0`, this is the original problem, so the results should match the othe
 Compile any file with a C++ compiler (shown here with `g++`):
 
 ```bash
-g++ -std=c++17 -O2 stack_solution.cpp -o stack_solution
-./stack_solution
+g++ -std=c++17 -O2 improved-solution.cpp -o improved-solution
+./improved-solution
 ```
 
 To check the brute force or stack solution on LeetCode, paste its `Solution` class into the problem's editor.
-
-## Testing and Performance
-
-- **Correctness:** LeetCode test cases for the original problem.
-- **Performance:** the C++ `<chrono>` library, timing different input sizes, edge cases and large arrays.
-
-## Tools
-
-C++, VS Code, LeetCode, GitHub
-
-## Division of Work
-
-| Task | Member(s) |
-|---|---|
-| Brainstorming and algorithm design | All |
-| Baseline solution | Shuvo |
-| Stack solution | Haroon |
-| Twist implementation | Julio, Shuvo |
-| Test cases and performance comparison | Haroon |
-| Presentation slides | Julio |
-| Presenting the project | All |
-
-## AI Use
-
-AI was used to help draft this README and to build the presentation slides, including the step-by-step diagrams. AI was not used to implement the baseline, stack or twist solutions, or for performance testing.
